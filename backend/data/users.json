@@ -1,0 +1,105 @@
+[
+    {
+        "email": "ali@gmail.com",
+        "password": "scrypt:32768:8:1$5Lb68RngS16ynlHv$d86b241742ecb3caad192706a114ed8a200048505f3f8cc43e7c6231ff6b796c5ce3f9dd3a76e6dd822724f04080606f988913bbc80c705d889c0869b8fb42f1",
+        "trades": [
+            {
+                "side": "buy",
+                "quantity": 1.0,
+                "price": 4004.81,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:48:32.938574"
+            },
+            {
+                "side": "sell",
+                "quantity": 2.0,
+                "price": 4033.4,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:48:37.743687"
+            },
+            {
+                "side": "buy",
+                "quantity": 12.0,
+                "price": 3996.13,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:48:42.128802"
+            },
+            {
+                "side": "buy",
+                "quantity": 12.0,
+                "price": 4033.18,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:48:43.907333"
+            },
+            {
+                "side": "sell",
+                "quantity": 34.0,
+                "price": 4021.27,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:48:48.387232"
+            },
+            {
+                "side": "buy",
+                "quantity": 44.0,
+                "price": 4008.8,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:49:08.180547"
+            },
+            {
+                "side": "buy",
+                "quantity": 44.0,
+                "price": 4011.3,
+                "currency": "VND",
+                "timestamp": "2025-11-16T04:49:08.829652"
+            },
+            {
+                "side": "buy",
+                "quantity": 2.0,
+                "price": 4035.16,
+                "currency": "VND",
+                "timestamp": "2025-11-16T05:06:48.467135"
+            },
+            {
+                "side": "sell",
+                "quantity": 3.0,
+                "price": 4029.62,
+                "currency": "VND",
+                "timestamp": "2025-11-16T05:06:53.167831"
+            },
+            {
+                "side": "buy",
+                "quantity": 11.0,
+                "price": 3997.21,
+                "currency": "VND",
+                "timestamp": "2025-11-16T07:56:52.252705"
+            },
+            {
+                "side": "buy",
+                "quantity": 2.0,
+                "price": 3999.96,
+                "currency": "VND",
+                "timestamp": "2025-11-16T08:09:35.293766"
+            },
+            {
+                "side": "buy",
+                "quantity": 46.0,
+                "price": 4030.55,
+                "currency": "VND",
+                "timestamp": "2025-11-16T08:09:39.226249"
+            },
+            {
+                "side": "sell",
+                "quantity": 17.0,
+                "price": 4002.74,
+                "currency": "VND",
+                "timestamp": "2025-11-16T08:20:07.304225"
+            },
+            {
+                "side": "buy",
+                "quantity": 25.0,
+                "price": 4027.08,
+                "timestamp": "2025-11-16T08:34:34.713390"
+            }
+        ]
+    }
+]

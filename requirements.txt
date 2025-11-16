@@ -1,0 +1,9 @@
+Flask
+Flask-Login
+pandas
+yfinance
+firebase-admin
+requests
+python-dotenv
+flask-cors
+random

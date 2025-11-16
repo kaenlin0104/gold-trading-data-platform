@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="text-3xl font-bold mb-4">Mô Phỏng Giao Dịch Vàng</h1>
+
+<div class="bg-gray-800 p-4 rounded-xl shadow mb-6">
+    <h2 class="text-xl mb-2">Biểu Đồ Giá Vàng</h2>
+    <canvas id="goldChart" class="w-full h-96"></canvas>
+</div>
+
+<div class="bg-gray-800 p-4 rounded-xl shadow mb-6">
+    <h2 class="text-xl mb-2">Biểu Đồ Lịch Sử Giá Vàng</h2>
+
+    <div class="flex space-x-2 mb-3">
+
+        <button class="range-btn bg-gray-700 px-3 py-1 rounded" data-days="30">30 ngày</button>
+        <button class="range-btn bg-gray-700 px-3 py-1 rounded" data-days="60">60 ngày</button>
+        <button class="range-btn bg-gray-700 px-3 py-1 rounded" data-days="120">120 ngày</button>
+        <button class="range-btn bg-gray-700 px-3 py-1 rounded" data-days="180">180 ngày</button>
+        <button class="range-btn bg-gray-700 px-3 py-1 rounded" data-days="360">360 ngày</button>
+
+        <input id="start-date" type="date" class="text-black px-2 py-1 rounded">
+        <input id="end-date" type="date" class="text-black px-2 py-1 rounded">
+        <button id="load-history-btn" class="bg-yellow-500 px-3 py-1 rounded">
+            Tải dữ liệu
+        </button>
+    </div>
+
+    <div class="w-full h-96">
+        <canvas id="goldPriceChart"></canvas>
+    </div>
+</div>
+
+<p>
+    Đi tới <a class="text-yellow-300 underline" href="/dashboard">Dashboard</a> |
+    <a class="text-blue-300 underline" href="/auth/login">Login</a>
+</p>
+
+{% endblock %}
+
+{% block scripts %}
+<script src="{{ url_for('static', filename='js/chart_gold.js') }}"></script>
+<script src="{{ url_for('static', filename='js/history_chart.js') }}"></script>
+{% endblock %}

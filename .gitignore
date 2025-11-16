@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+firebase-key.json
+.env
+*.db
+*.sqlite
+data/*.json
