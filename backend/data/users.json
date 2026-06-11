@@ -99,7 +99,35 @@
                 "quantity": 25.0,
                 "price": 4027.08,
                 "timestamp": "2025-11-16T08:34:34.713390"
+            },
+            {
+                "side": "buy",
+                "quantity": 12.0,
+                "price": 4007.31,
+                "timestamp": "2025-11-16T18:19:59.077606"
+            },
+            {
+                "side": "buy",
+                "quantity": 12.0,
+                "price": 4030.61,
+                "timestamp": "2025-11-16T19:11:18.643794"
+            },
+            {
+                "side": "sell",
+                "quantity": 5.0,
+                "price": 3997.36,
+                "timestamp": "2025-11-16T19:11:24.865684"
             }
         ]
+    },
+    {
+        "email": "kin@gmail.com",
+        "password": "scrypt:32768:8:1$94pd5SZtiOKYGGCs$6a33680cc30dfcb45d09ecd2c66d80cb9c9780aa64b26c47b46a85b220ab84be46bebb2812c20f86a3459e39de5096e317a122aa78837babe697c656b1841071",
+        "trades": []
+    },
+    {
+        "email": "lany123@gmail.com",
+        "password": "scrypt:32768:8:1$IdX3dkH359aeGUSA$d261b5296df7755438d7ca76332437768ad5d3aae92c6ede66d649f3bcdb9a3560927f1e47a71e600b27cd01ea12d268b81253d483e73231be59f99c69cd4734",
+        "trades": []
     }
 ]
